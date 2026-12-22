@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Brillion</title>
+<meta name="claude:search" content="Brillion is a daily chess trivia game in pixel art, in the style of Krillion. Players get seven prompts with 25 seconds each, in thirteen formats: naming things, best and worst moves, unusual checkmates, memory, counting moves, guessing years and setting the eval bar. There is also an archive, an infinite mode and Zugzwang, a pass-the-mine multiplayer game. Rarer and closer answers sink a seahorse knight deeper into a sea of sunken chess pieces.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&display=swap&text=abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ%20.%2C%3F%21%E2%80%99%27%28%29-%3A%E2%80%9C%E2%80%9D%E2%80%93%26">
+<link rel="stylesheet" href="style.css"></head><body>
+<canvas id="sea" aria-hidden="true"></canvas><div id="flash" aria-hidden="true"></div>
+<header id="hud" hidden><button id="quit" aria-label="Leave the dive">✕</button><div id="pips"></div><div class="num"><b id="score">0</b><span id="depth">0 m</span></div></header>
+<main>
+<section class="view" id="home">
+  <h1>Brillion</h1><p class="sub">7 chess prompts, 25 seconds each. Rarer answers sink deeper.</p>
+  <div class="dock"><button id="start" class="big">Begin descent</button>
+  <div class="modes"><button id="zbtn">Zugzwang<small>Multiplayer</small></button><button id="inf">Infinite<small>No end</small></button><button id="arch">Archive<small>Past dives</small></button><button data-open="#free">Free dive<small>Pick a kind</small></button></div>
+  <div class="row"><button id="acct">Sign in</button><button data-open="#how">How to play</button><button data-open="#hats">Hats</button><button id="mute">Sound on</button><button class="fbopen">Feedback</button></div>
+  <p class="small"><span id="daynum"></span><span id="stats"></span></p></div>
+</section>
+<section class="view" id="ask" hidden>
+  <div class="panel"><div class="meta"><span id="cat"></span><span id="round"></span></div>
+  <h2 id="q"></h2><div id="bar"><i></i><b id="time">25</b></div>
+  <div class="bwrap" id="bwrap"><div class="ranks"></div><canvas id="board"></canvas><div class="files"></div><div id="promo" hidden></div></div>
+  <div id="evalbox" hidden><div id="ebar" aria-hidden="true"><i id="ewhite"></i></div><input id="eslide" type="range" min="-8" max="8" step="0.5" value="0" aria-label="Evaluation"><div class="row"><b id="enum">0.0</b><span id="eside">Equal</span><button id="elock" type="button">Lock in</button></div></div>
+  <form id="form"><input id="answer" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-label="Your answer"><button>Dive</button></form>
+  <div id="sug" role="status" hidden><p>Did you mean <b id="sugname"></b>?</p><div class="row"><button id="sugyes" type="button">Yes, dive</button><button id="sugno" type="button">No</button></div></div>
+  <p id="msg" role="status"></p></div>
+</section>
+<section class="view" id="fall" hidden><p id="count" aria-hidden="true"></p></section>
+<section class="view" id="tell" hidden>
+  <div class="shout"><h2 id="tier"></h2><p id="gain"></p></div>
+  <div class="panel"><div class="bwrap" id="twrap"><div class="ranks"></div><canvas id="tboard"></canvas><div class="files"></div></div>
+  <div class="talk"><p id="given"></p><div id="why"></div><div class="row"><button id="replay">Watch the line</button><button id="next" class="big">Next prompt</button><button id="stop" hidden>Stop here</button></div></div></div>
+</section>
+<section class="view" id="end" hidden>
+  <div class="panel"><div class="meta"><span id="etitle"></span></div><h2 id="etotal"></h2><p id="ezone"></p>
+  <div id="crowd" hidden><h3>Scores today</h3><p id="crank" role="status"></p><div id="cplot" role="group" aria-label="How many people reached each depth today"></div><div id="caxis" aria-hidden="true"><span>0 m</span><span>3,500 m</span><span>7,000 m</span></div><p id="cread"></p></div>
+  <div class="row"><button id="copy" class="big">Copy result</button><button id="again">Free dive</button><button id="tohome">Home</button><button class="fbopen">Feedback</button></div><p id="copied" role="status"></p>
+  <div class="anshead"><p class="hint">Tap a prompt to see every answer.</p><button id="openall">Show all answers</button></div><div id="rounds"></div></div>
+</section>
+<section class="view" id="zug" hidden>
+  <div class="panel" id="zmenu"><div class="meta"><span>Multiplayer</span></div><h2>Zugzwang</h2>
+  <p>It’s your move, and you don’t want it. Everyone answers the same prompt in turn. Give an answer nobody has used to pass the mine on, because whoever holds it when it blows loses a life. The last one afloat wins.</p>
+  <label for="zname">Your name</label><input id="zname" maxlength="14" autocomplete="off">
+  <div class="row"><button id="zhost" class="big">Host open game</button><button id="zpriv">Host with code only</button><button id="zbots">Play three bots</button></div>
+  <form id="zjoin"><input id="zjcode" maxlength="4" placeholder="four-letter code" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Game code"><button>Join</button></form><p id="zerr" role="status"></p>
+  <h3>Open games</h3><div id="zopen" class="stack"></div><p id="znet" class="small"></p><div class="row"><button id="zback">Home</button></div></div>
+  <div class="panel" id="zlobby" hidden><div class="meta"><span>Zugzwang</span></div><p>Game code</p><p id="zcode"></p><p id="zpub" class="small"></p><div id="zseats" class="zgrid"></div>
+  <p id="zwait" role="status"></p><div class="row"><button id="zstart" class="big">Start</button><button id="zbot">Add a bot</button><button class="zleave">Leave</button></div></div>
+  <div class="panel" id="zgame" hidden><div class="ztop"><canvas id="zmine" aria-hidden="true"></canvas><div><h2 id="zq"></h2><p id="zstate" role="status"></p></div></div>
+  <p id="zlast"></p><p id="ztyping" aria-hidden="true"></p>
+  <form id="zform" hidden><input id="zin" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-label="Your answer" placeholder="type an answer"><button>Pass it</button></form>
+  <div id="zsug" class="sug" hidden><p>Did you mean <b id="zsugname"></b>?</p><div class="row"><button id="zyes" type="button">Yes</button><button id="zno" type="button">No</button></div></div><p id="zmsg" role="status"></p>
+  <div id="zplayers" class="zgrid"></div><p id="zwait2"></p><div class="row" id="zend"><button id="zagain" class="big">Play again</button></div><div class="row"><button class="zleave">Leave</button></div></div>
+</section>
+</main>
+<dialog id="how"><button class="close" aria-label="Close">✕</button><h2>How to play</h2>
+<p>Seven prompts a day, 25 seconds each. Some ask you to name something, some want a move, and others want a square, a number or an evaluation.</p>
+<p>When you name something, the less obvious your answer, the more it scores. If you make a small typo, the game asks which answer you meant. A rejected answer costs you nothing but time.</p>
+<p>For moves, tap or drag a piece, or type the move. Your first legal move counts. For numbers, squares and evaluations, the closer you are, the deeper you sink. In Flash memory, the first 5 seconds are for memorising the board, and the other 20 are for answering.</p>
+<p>Every prompt has exactly one One in a Brillion. Some also hide one Too Clever, which looks just like it until you stop sinking. The full answers are on the results page.</p>
+<ul id="tierlist"></ul><p>Every point sinks you 10 metres. 7,000 m is the bottom.</p>
+<p>Infinite keeps dealing prompts until you stop. Only daily dives, including ones from the archive, add to your total depth and unlock hats. In the archive you can look back at any past dive, or play one you missed.</p>
+<p>In Zugzwang you start with two lives and can hold three. Every 600 points of answers earns one back. Once the mine reaches you, you always get at least 8 seconds. A wrong or used answer only costs you time.</p>
+<p>Finishing the daily dive adds your score, without your name, to the graph everyone sees. Free dives aren’t counted.</p>
+<p class="small" id="privacy">If you’re signed in to claude.ai, the game also counts your visits and which modes you play. Only the game’s owner can see those counts, and they’re shown without names.</p>
+<p class="small">Name rarities were set by hand, not by counting players. Moves were graded by Stockfish, and offbeat moves were counted in 12,077 online games. Brillion is a fan-made game inspired by Krillion and isn’t connected to it. The game’s code is <a href="https://github.com/HiksiPT/Brillion" target="_blank" rel="noopener">open source on GitHub</a> under the MIT licence.</p></dialog>
+<dialog id="free"><button class="close" aria-label="Close">✕</button><h2>Free dive</h2><p>Seven random prompts, as often as you like. It doesn’t touch your daily dive.</p><div class="stack"><button class="big" data-free="mix">Mixed</button><button data-free="boards">Boards only</button><button data-free="words">Words only</button></div><p class="or">Or seven of one kind:</p><div id="kinds"></div></dialog>
+<dialog id="archive"><button class="close" aria-label="Close">✕</button><h2>Archive</h2><p id="archsum"></p><div id="archlist"></div></dialog>
+<dialog id="account"><button class="close" aria-label="Close">✕</button><h2>Your account</h2><div id="acctbody"></div></dialog>
+<dialog id="feedback"><button class="close" aria-label="Close">✕</button><h2>Feedback</h2><form id="fbform">
+<label for="fbkind">What’s it about?</label><select id="fbkind"><option value="idea">Idea</option><option value="bug">Something’s broken</option><option value="wrong">Wrong question or answer</option><option value="other">Other</option></select>
+<label for="fbtext">Your message</label><textarea id="fbtext" rows="5" placeholder="If it’s about a question, say which one"></textarea><p id="fbleft" class="small"></p>
+<p class="small">Only the game’s owner can read this. Your name isn’t attached, so add a way to reach you if you’d like a reply.</p>
+<p id="fbmsg" role="status"></p><div class="row"><button id="fbsend" class="big">Send</button><a id="fbgit" href="https://github.com/HiksiPT/Brillion/issues/new" target="_blank" rel="noopener" hidden>Post on GitHub</a></div></form></dialog>
+<dialog id="hats"><button class="close" aria-label="Close">✕</button><h2>Hats</h2><p id="hatm"></p><div id="hatlist"></div></dialog>
+<script src="data.js"></script><script src="match.js"></script><script src="art.js"></script><script src="server.js"></script><script src="net.js"></script><script src="traffic.js"></script><script src="game.js"></script><script src="login.js"></script><script src="party.js"></script><script src="feedback.js"></script>
+</body></html>

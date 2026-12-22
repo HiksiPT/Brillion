@@ -1,0 +1,293 @@
+# @id | category | question | strip words | eco-fill
+# tiers: P plankton, C too clever, S schooler, R rare, D deep cut, G one in a brillion.  "Name=alias=alias; Name"
+@gambit|Gambits|Name a chess gambit|gambit countergambit counter|gambits
+P Queen's Gambit; King's Gambit
+C Evans Gambit; Danish Gambit; Scotch Gambit
+S Vienna Gambit; Smith-Morra Gambit=Morra; Englund Gambit; Benko Gambit=Volga Gambit; Budapest Gambit; Stafford Gambit; Halloween Gambit; Latvian Gambit; Blackmar-Diemer Gambit=BDG=Diemer; Fried Liver=Fried Liver Attack
+R Albin Countergambit; Elephant Gambit; Falkbeer Countergambit; Marshall Gambit=Marshall Attack; Wing Gambit; Tennison Gambit; Göring Gambit=Goring; Ponziani Gambit; Cochrane Gambit; Rousseau Gambit; Jaenisch Gambit=Schliemann Gambit; Muzio Gambit; Kieseritzky Gambit; Milner-Barry Gambit; From's Gambit; Staunton Gambit; Jerome Gambit; Blumenfeld Countergambit; Icelandic-Palme Gambit=Icelandic Gambit=Palme Gambit; Portuguese Gambit; Center Gambit; Traxler Counterattack=Traxler=Wilkes-Barre; Bishop's Gambit; Alien Gambit; Nakhmanson Gambit; Rio Gambit; Intercontinental Ballistic Missile Gambit=ICBM Gambit=ICBM
+G Coca-Cola Gambit; Spike Lee Gambit; Quetzalcoatlus Gambit; Aged Gibbon Gambit; Nathan Gambit; Hekili-Loa Gambit; Kahiko-Hula Gambit; Papa-Ticulat Gambit; Trencianske-Teplice Gambit; Lobster Gambit; Gaga Gambit; Rotary-Albany Gambit; Regina-Nu Gambit; Orthoschnapp Gambit; El Columpio Gambit; Ghulam-Kassim Gambit; Clam Gambit; Prianishenmo Gambit; Omega-Isis Gambit
+
+@opening|Openings|Name a chess opening or defense|opening defense defence game system attack|openings
+P Sicilian Defense; Queen's Gambit; Italian Game=Giuoco Piano; London System; French Defense; Ruy Lopez=Spanish Opening=Spanish Game
+C Caro-Kann Defense; Scotch Game; King's Gambit; English Opening; Bongcloud Attack
+S Vienna Game; Scandinavian Defense=Center Counter; King's Indian Defense=KID; Pirc Defense; Petrov's Defense=Petroff=Russian Defense=Russian Game; Dutch Defense; Slav Defense; Four Knights Game; Philidor Defense; Catalan Opening; Nimzo-Indian Defense; Danish Gambit; Benoni Defense; Bishop's Opening; Queen's Gambit Accepted; Queen's Gambit Declined; Fried Liver Attack; Englund Gambit; Two Knights Defense; Alekhine Defense; Modern Defense; Bird Opening=Bird's Opening; Grob Opening=Grob's Attack
+R Grünfeld Defense; Réti Opening; Benko Gambit; Center Game; Ponziani Opening; Trompowsky Attack; Semi-Slav Defense; Queen's Indian Defense; Budapest Gambit; Owen Defense; Colle System; King's Indian Attack=KIA; Three Knights Opening; Hippopotamus Defense=Hippo; Polish Opening=Orangutan=Sokolsky Opening; Nimzo-Larsen Attack=Larsen's Opening; Nimzowitsch Defense; Bogo-Indian Defense; Tarrasch Defense; Latvian Gambit; Elephant Gambit; St. George Defense; Smith-Morra Gambit; Blackmar-Diemer Gambit; Torre Attack; Old Indian Defense; Rapport-Jobava System=Jobava London; Van Geet Opening=Dunst Opening; Stonewall Attack=Stonewall; Halloween Gambit; Evans Gambit; Scotch Gambit
+G Creepy Crawly Formation; Fried Fox Defense; Lemming Defense; Sodium Attack; Canard Opening; Zaire Defense; Marienbad System; Valencia Opening; Montevideo Defense; Vulture Defense; Döry Defense; Lasker Simul Special; Global Opening; Kangaroo Defense; Dresden Opening; Goldsmith Defense
+
+@sicilian|Openings|Name a variation of the Sicilian Defense|variation attack sicilian defense gambit system|fam:Sicilian Defense
+P Najdorf Variation; Dragon Variation
+C Accelerated Dragon; Closed; Open
+S Alapin Variation; Smith-Morra Gambit=Morra; Sveshnikov Variation=Lasker-Pelikan; Classical Variation; Scheveningen Variation; Taimanov Variation; Grand Prix Attack; Kan Variation
+R Hyperaccelerated Dragon; Rossolimo Attack=Nyezhmetdinov-Rossolimo Attack; Moscow Variation; Kalashnikov Variation; Bowdler Attack; Richter-Rauzer Variation; Wing Gambit; Four Knights Variation; Sozin Attack; Velimirovic Attack; O'Kelly Variation; McDonnell Attack; French Variation; Yugoslav Attack; English Attack; Pin Variation
+G Mongoose Variation; Gaw-Paw Variation; Godiva Variation; Jalalabad Variation; King David's Opening; Magnus Smith Trap; Big Clamp Formation; Hyperaccelerated Pterodactyl; Brick Variation; Double-Dutch Gambit
+
+@french|Openings|Name a variation of the French Defense|variation attack french defense gambit system|fam:French Defense
+P Advance Variation; Exchange Variation
+C Winawer Variation; Classical Variation
+S Tarrasch Variation; Rubinstein Variation; Steinitz Variation; Milner-Barry Gambit; McCutcheon Variation; King's Indian Attack
+R Alekhine-Chatard Attack; Two Knights Variation; Burn Variation; Paulsen Variation; Wing Gambit; Guimard Variation; Normal Variation; Chigorin Variation; Knight Variation; Poisoned Pawn Variation
+G Banzai-Leong Gambit; Franco-Hiva Gambit; Orthoschnapp Gambit; Perseus Gambit; Mediterranean Defense; Hecht-Reefschläger Variation
+
+@ruy|Openings|Name a variation of the Ruy Lopez|variation attack defense defence gambit ruylopez system|fam:Ruy Lopez
+P Berlin Defense; Exchange Variation
+C Marshall Attack; Morphy Defense; Closed
+S Open; Steinitz Defense; Classical Defense; Schliemann Defense=Jaenisch Gambit; Breyer Defense; Chigorin Defense
+R Bird Variation=Bird's Defense; Cozio Defense; Zaitsev System; Noah's Ark Trap; Fianchetto Defense=Smyslov Defense; Arkhangelsk Defense=Archangel; Norwegian Variation=Taimanov; Møller Defense; Worrall Attack; Steinitz Defense Deferred=Modern Steinitz; Alapin Defense
+G Rotary-Albany Gambit; Nürnberg Variation; Retreat Variation; Halloween Attack; Vinogradov Variation; Bulgarian Variation; Lucena Variation
+
+@caro|Openings|Name a variation of the Caro-Kann|variation attack defense gambit carokann system|fam:Caro-Kann Defense
+P Advance Variation; Exchange Variation
+C Classical Variation=Capablanca Variation
+S Fantasy Variation=Maróczy Variation=Tartakower; Panov Attack=Panov-Botvinnik; Two Knights Attack
+R Karpov Variation=Smyslov Variation; Bronstein-Larsen Variation; Hillbilly Attack; Tartakower Variation; Alien Gambit; Short Variation; Botvinnik-Carls Defense; Korchnoi Variation; Main Line; Bayonet Attack; Tal Variation
+G Apocalypse Attack; Martian Gambit; Scorpion-Horus Gambit; Massachusetts Defense; St. Patrick's Attack; Ulysses Gambit; De Bruycker Defense; Finnish Variation; Campomanes Attack
+
+@kidnimzo|Openings|Name a variation of the King's Indian or Nimzo-Indian|variation attack defense system gambit|fam:King's Indian Defense,Nimzo-Indian Defense
+P Classical Variation; Sämisch Variation
+C Four Pawns Attack
+S Fianchetto Variation; Petrosian Variation; Averbakh Variation; Rubinstein System; Exchange Variation; Mar del Plata Variation
+R Leningrad Variation; Makogonov Variation; Bayonet Attack; Gligoric System; Three Knights Variation; Orthodox Variation; Normal Variation; Hübner Variation; Kmoch Variation; Smyslov Variation; Larsen Variation; Spielmann Variation; Capablanca Variation; Panno Variation; Yugoslav Variation
+G Kazakh Variation; Six Pawns Attack; Zinnowitz Variation; Pomar System; Dilworth Gambit; St. Petersburg Variation; Santasiere Variation
+
+@animal|Openings|Name an opening, variation or trap with an animal in its name|opening defense defence variation attack gambit trap the
+P Dragon=Sicilian Dragon=Accelerated Dragon
+C Hippopotamus Defense=Hippo; Orangutan=English Orangutan
+S Elephant Gambit=Elephant Trap; Hedgehog; Lion Defense=Black Lion=Lion Claw
+R Rat Defense; Fishing Pole Trap=Fishing Pole; Pterodactyl Defense; Bird Opening=Bird's Opening; Cow Opening=The Cow; Vulture Defense; Monkey's Bum
+D The Whale=Whale Variation; Fried Fox Defense; Kangaroo Defense; Porcupine Variation; Great Snake Variation=Snake Benoni=Snake; Lobster Gambit; Scorpion-Grob Gambit=Scorpion; Mosquito Gambit; Horsefly Gambit; Gibbon Gambit; Canard Opening=Duck; Woozle Defense; Crab Opening=Crab; Raptor Variation
+G Aged Gibbon Gambit; Mongoose Variation; Lemming Defense; Quetzalcoatlus Gambit; Clam Gambit; Kingfisher Gambit; Nightingale Gambit; Cormorant Gambit
+
+@place|Openings|Name an opening or variation named after a place or nationality|opening defense defence variation attack gambit game system
+P Sicilian Defense; French Defense; Italian Game; English Opening
+C London System; Scotch Game
+S Vienna Game; Scandinavian Defense; Dutch Defense; Berlin Defense; Spanish Opening=Ruy Lopez; Catalan Opening; King's Indian Defense=Indian Defense=Queen's Indian Defense; Danish Gambit; Russian Game=Russian Defense
+R Budapest Gambit; Latvian Gambit; Leningrad Variation=Leningrad Dutch; Slav Defense=Semi-Slav Defense; Polish Opening=Polish Defense; Scheveningen Variation; Hungarian Opening=Hungarian Defense; Cambridge Springs Defense; Portuguese Gambit=Portuguese Opening; Moscow Variation; Meran Variation; Norwegian Defense=Norwegian Variation; Yugoslav Attack; Arkhangelsk Defense=Archangel; Baltic Defense; Czech Defense=Czech Benoni; Manhattan Variation=Manhattan Gambit; Mar del Plata Variation; Austrian Attack; Icelandic Gambit
+D Belgrade Gambit; Saragossa Opening; Amsterdam Attack=Amsterdam Variation; Montevideo Defense; Mexican Defense; Australian Defense=Australian Gambit; Basque Opening=Basque Gambit; Paris Opening=Paris Defense=Paris Gambit; Marienbad System; Edinburgh Variation; Prague Variation; Tübingen Gambit; Copenhagen Variation; Volga Gambit; Brooklyn Variation=Brooklyn Benko Gambit; Argentinian Gambit; Aachen Gambit; Zurich Variation=Zurich Gambit; Finnish Variation; Bulgarian Variation; Irish Gambit; Brussels Gambit; Venice Attack; Swiss Gambit; Warsaw Variation=Warsaw Gambit; Chinese Variation=Chinese Gambit; Bavarian Gambit
+G Jalalabad Variation; Kazakh Variation; Zaire Defense; Valencia Opening; Massachusetts Defense; Omaha Gambit; San Francisco Gambit; Colorado Countergambit; Trencianske-Teplice Gambit; Troon Gambit; Eastbourne Gambit; Dresden Opening; Düsseldorf Gambit; Nürnberg Variation; Mediterranean Defense
+
+@champ|Players|Name a world chess champion
+P Magnus Carlsen=Magnus; Garry Kasparov=Gary Kasparov; Bobby Fischer=Robert Fischer
+C Viswanathan Anand=Vishy Anand=Vishy; Gukesh Dommaraju=D Gukesh; Mikhail Tal=Misha Tal
+S Anatoly Karpov; José Raúl Capablanca=Capa; Ding Liren=Ding; Vladimir Kramnik; Javokhir Sindarov
+R Boris Spassky; Alexander Alekhine; Mikhail Botvinnik; Emanuel Lasker; Tigran Petrosian; Wilhelm Steinitz=William Steinitz
+D Max Euwe; Vasily Smyslov; Veselin Topalov
+G Rustam Kasimdzhanov; Alexander Khalifman; Ruslan Ponomariov
+
+@wchamp|Players|Name a women's world chess champion (up to 2025)
+P Hou Yifan
+C Susan Polgar=Zsuzsa Polgar
+S Ju Wenjun; Alexandra Kosteniuk
+R Vera Menchik; Nona Gaprindashvili; Maia Chiburdanidze; Tan Zhongyi
+D Xie Jun; Antoaneta Stefanova; Mariya Muzychuk; Anna Ushenina; Zhu Chen
+G Xu Yuhua; Lyudmila Rudenko=Ludmila Rudenko; Olga Rubtsova; Elisaveta Bykova=Elizaveta Bykova
+
+@gm|Players|Name a grandmaster who is not one of the 19 classical world champions
+P Hikaru Nakamura=Hikaru; Fabiano Caruana=Fabi
+C Judit Polgar; Alireza Firouzja; Praggnanandhaa Rameshbabu=Praggnanandhaa=Pragg; Ian Nepomniachtchi=Nepo=Nepomniachi=Nepomniatchi
+S Hou Yifan; Alexandra Kosteniuk; Susan Polgar; Veselin Topalov; Levon Aronian; Wesley So; Anish Giri; Hans Niemann; Maxime Vachier-Lagrave=MVL; Daniel Naroditsky=Danya; Arjun Erigaisi=Arjun; Sergey Karjakin; Ben Finegold; Vincent Keymer; Viktor Korchnoi; Nodirbek Abdusattorov=Nodirbek; Daniil Dubov; Richard Rapport; Eric Hansen; Aman Hambleton; Abhimanyu Mishra
+R Ju Wenjun; Tan Zhongyi; Mariya Muzychuk; Nona Gaprindashvili; Maia Chiburdanidze; Rustam Kasimdzhanov; Ruslan Ponomariov; Shakhriyar Mamedyarov=Shakh; Teimour Radjabov; Vasyl Ivanchuk=Vassily Ivanchuk; Boris Gelfand; Alexander Grischuk; Peter Svidler; Peter Leko; Nigel Short; David Bronstein; Paul Keres; Bent Larsen; Samuel Reshevsky; Yasser Seirawan; Maurice Ashley; Alexei Shirov; Michael Adams; Gata Kamsky; Akiba Rubinstein; Leinier Dominguez; Sam Shankland; Jan-Krzysztof Duda; Wei Yi; Andrey Esipenko; Vidit Gujrathi=Vidit; Simon Williams=Ginger GM; Awonder Liang; Sam Sevian; Jeffery Xiong; Ray Robson; Vladislav Artemiev; Parham Maghsoodloo; Humpy Koneru=Koneru Humpy; Aleksandra Goryachkina; Vaishali Rameshbabu=Vaishali; Divya Deshmukh=Divya; Harika Dronavalli; Kateryna Lagno; Anna Muzychuk; Pentala Harikrishna; Lev Polugaevsky; Efim Geller; Svetozar Gligoric; Jan Timman; Miguel Najdorf; Mark Taimanov; Igor Lysyj; Oleksandr Bortnyk; Andrew Tang=Penguingm; Pavel Eljanov; Dmitry Andreikin; David Navara; Radoslaw Wojtaszek; Etienne Bacrot; Nihal Sarin; Raunak Sadhwani; Yu Yangyi; Wang Yue; Li Chao; Bu Xiangzhi; Lu Shanglei; Le Quang Liem; Wang Hao; Jorden van Foreest; Dmitry Jakovenko; Evgeny Tomashevsky; Nikita Vitiugov; Ernesto Inarkiev; Francisco Vallejo Pons=Paco Vallejo; Lajos Portisch; Zoltan Ribli; Robert Hübner; Wolfgang Uhlmann; Ulf Andersson; Tony Miles; John Nunn; Jonathan Speelman; Murray Chandler; Raymond Keene; Matthew Sadler; David Howell; Gawain Jones; Luke McShane; Danny Gormally; Larry Christiansen; Joel Benjamin; Nick de Firmian; Lev Alburt; Alex Yermolinsky; Alexander Onischuk; Varuzhan Akobian; Robert Hess; Timur Gareyev; Alexander Beliavsky; Artur Yusupov; Rafael Vaganian; Oleg Romanishin; Leonid Stein; Isaac Boleslavsky; Alexander Kotov; Yuri Averbakh; Ratmir Kholmov; Evgeny Bareev; Alexey Dreev; Sergei Rublevsky; Viktor Bologan; Kiril Georgiev; Ivan Cheparinov; Ivan Sokolov; Loek van Wely; Predrag Nikolic; Ljubomir Ljubojevic; Borislav Ivkov; Laszlo Szabo; Gedeon Barcza; Pal Benko; Arthur Bisguier; Larry Evans; Robert Byrne; William Lombardy; Reuben Fine; Isaac Kashdan; Savielly Tartakower; Ossip Bernstein; Gideon Stahlberg; Fridrik Olafsson; Johann Hjartarson; Hannes Stefansson; Simen Agdestein; Jon Ludvig Hammer; Aryan Tari; Nils Grandelius; Peter Heine Nielsen; Laurent Fressinet; Joel Lautier; Romain Edouard; Jules Moussard; Marc'Andria Maurizzi; Matthias Bluebaum; Arkadij Naiditsch; Liviu-Dieter Nisipeanu; Krishnan Sasikiran; Surya Ganguly; Baskaran Adhiban=Adhiban; Dibyendu Barua; Pravin Thipsay; Eugenio Torre; Julio Granda Zuniga; Oscar Panno; Henrique Mecking; Gilberto Milos; Lenier Perez; Lazaro Bruzon; Jesus Nogueiras; Alejandro Ramirez; Emil Sutovsky; Ilya Smirin; Smbat Lputian; Gabriel Sargissian; Vladimir Akopian; Baadur Jobava; Zurab Azmaiparashvili; Vugar Gashimov; Rauf Mamedov; Pia Cramling; Irina Krush; Nana Dzagnidze; Bela Khotenashvili; Zhansaya Abdumalik; Bibisara Assaubayeva; Lei Tingjie; Zhu Jiner; Nino Batsiashvili; Elisabeth Paehtz; Monika Socko; Valentina Gunina; Zhao Xue; Hoang Thanh Trang; Yagiz Kaan Erdogmus=Yagiz Erdogmus; Volodar Murzin; Aravindh Chithambaram=Aravindh; Bassem Amin; Ahmed Adly; Amin Tabatabaei; Max Warmerdam; Nodirbek Yakubboev; Shamsiddin Vokhidov; Haik Martirosyan; Alexey Sarana; Vladimir Fedoseev; Maxim Matlakov; Maxim Rodshtein; Igor Kovalenko; Anton Korobov; Yuriy Kuzubov; Kirill Shevchenko
+D Alexander Khalifman; Xie Jun; Zhu Chen; Antoaneta Stefanova; Anna Ushenina; Vugar Gashimov; Yuri Averbakh; Eugenio Torre; Dibyendu Barua; Ossip Bernstein; Gedeon Barcza; Bela Khotenashvili; Oscar Panno; Nino Batsiashvili; Johann Hjartarson; Kiril Georgiev; Laszlo Szabo; Ivan Cheparinov; Smbat Lputian; Pravin Thipsay; Lazaro Bruzon; Gilberto Milos; Zurab Azmaiparashvili; Rafael Vaganian; Oleg Romanishin; Ratmir Kholmov; Borislav Ivkov; Gideon Stahlberg; Isaac Kashdan; Hannes Stefansson; Jesus Nogueiras; Ahmed Adly; Hoang Thanh Trang; Monika Socko; Shamsiddin Vokhidov; Yuriy Kuzubov; Ernesto Inarkiev; Wolfgang Uhlmann; Zoltan Ribli; Alexander Kotov; Isaac Boleslavsky; Julio Granda Zuniga; Surya Ganguly; Lev Alburt; Igor Lysyj; Lu Shanglei; Viktor Bologan; Liviu-Dieter Nisipeanu; Predrag Nikolic; Bassem Amin; Volodar Murzin; Zhao Xue; Nana Dzagnidze; Max Warmerdam; Maxim Rodshtein; Jules Moussard; Romain Edouard; Nick de Firmian; Robert Hess
+G Amon Simutowe; Slim Belkhodja; Fabien Libiszewski; Kenny Solomon; Bator Sambuev; Ye Rongguang; Mir Sultan Khan=Sultan Khan; Florin Gheorghiu; Milan Matulovic; Srinath Narayanan; Hichem Hamdouchi; Mohamed Haddouche; Vladimir Malakhov
+
+@mate|Checkmates|Name a checkmate pattern|mate checkmate pattern
+P Back-Rank Mate=Back Rank=Corridor Mate; Scholar's Mate=Four Move Checkmate; Smothered Mate=Philidor's Legacy
+C Fool's Mate=Two Move Checkmate; Ladder Mate=Lawnmower Mate=Rook Roller=Staircase Mate
+S Arabian Mate; Anastasia's Mate; Queen and King Mate=Queen Mate=Kiss of Death=Support Mate; Epaulette Mate=Epaulettes; Opera Mate; Bishop and Knight Mate; Legal's Mate
+R Boden's Mate; Hook Mate; Swallow's Tail Mate=Gueridon Mate; Dovetail Mate=Cozio's Mate; Morphy's Mate; Damiano's Mate; Greco's Mate; Lolli's Mate; Blackburne's Mate; Two Bishops Mate=Double Bishop Mate; Triangle Mate; Suffocation Mate; Blind Swine Mate=Pigs on the seventh
+D Réti's Mate; Pillsbury's Mate; Anderssen's Mate; Max Lange's Mate; Mayet's Mate; Corner Mate; Damiano's Bishop Mate; Vukovic Mate; Kill Box Mate; Balestra Mate; Railroad Mate; Hopper Mate; Box Mate=Two Rooks Mate
+G David and Goliath Mate; Diagonal Corridor Mate; H-file Mate; Double Knight Mate; Pawn Mate
+
+@tactic|Tactics|Name a chess tactic|attack tactic the
+P Fork=Knight Fork=Double Attack=Royal Fork=Family Fork; Pin=Absolute Pin=Relative Pin
+C Skewer; Discovered Attack=Discovered Check=Discovery; Sacrifice
+S Double Check; Deflection; X-Ray; Zwischenzug=Intermezzo=In-between move; Battery=Alekhine's Gun; Checkmate Threat=Mating Net=Mate Threat; Trapped Piece=Trapping a piece
+R Decoy=Attraction; Removing the Defender=Removal of the guard=Removing the guard=Undermining; Overloading=Overload=Overloaded Piece; Windmill=See-saw; Interference; Clearance=Clearance Sacrifice; Desperado; Perpetual Check=Perpetual; Zugzwang; Underpromotion; Exchange Sacrifice; Greek Gift=Greek Gift Sacrifice; Breakthrough=Pawn Breakthrough; Queen Sacrifice
+D Cross-Check; Combination; Hook and Ladder Trick=Hook and ladder; Quiet Move; Line Opening; Stalemate Trick=Stalemate; Kick; Blockade; Simplification; Domination; Counterattack; Prophylaxis; Triangulation; Block=Blocking; Self-Block; Tempo Gain=Gain of tempo
+G Plachutta; Novotny; Grimshaw; Rook Lift; Switchback; King Walk=King March; Mysterious Rook Move; Bristol Clearance=Bristol; Lasker's Double Bishop Sacrifice=Double Bishop Sacrifice
+
+@engine|Computers|Name a chess engine or chess computer|chess
+P Stockfish; Deep Blue
+C AlphaZero=Alpha Zero; Leela Chess Zero=Leela=Lc0
+S Komodo=Komodo Dragon=Dragon; Rybka; Fritz=Deep Fritz; Houdini; Torch; Martin=Martin Bot
+R Shredder; Deep Thought; Junior=Deep Junior; Hiarcs; Berserk; Ethereal; Crafty; Maia; Mephisto; The Turk=Mechanical Turk; Obsidian; Fire; Hydra; Fruit; Mittens; Sunfish; Chessmaster
+D Belle; Toga=Toga II; Naum; Critter; Cray Blitz; HiTech; Koivisto; Rubichess; Ajeeb; GNU Chess; Kaissa; Igel; Seer; Caissa; PlentyChess; Viridithas; Stormphrax; Reckless; Rebel; Genius=Chess Genius; Ferret; Zappa; Spike; Gull; Andscacs; Laser; Xiphos; Allie; Texel; Clover; Alexandria; Black Marlin; Arasan; MicroMax; SlowChess; Nemorino; Novag; Saitek; Sargon; Ikarus; Glaurung
+G Turochamp; El Ajedrecista; Mephisto Glasgow; MANIAC=Los Alamos Chess; Mac Hack=Mac Hack VI; Kotok-McCarthy; Chess 4.5=Chess 4; Ostrich; 1K ZX Chess
+
+@streamer|Internet|Name a chess YouTuber or streamer
+P GothamChess=Levy Rozman=Levy=Gotham; Hikaru Nakamura=Hikaru=GMHikaru
+C BotezLive=Alexandra Botez=Andrea Botez=Botez=Botez Sisters; agadmator=Antonio Radic; Daniel Naroditsky=Danya; Magnus Carlsen=Magnus
+S Eric Rosen; ChessBrah=Eric Hansen=Aman Hambleton=Chessbrahs; Anna Cramling; Ben Finegold; Samay Raina; Chess.com; Nemo Zhou=Nemo=akaNemsko=Qiyu Zhou; Dina Belenkaya
+R Sagar Shah=ChessBase India; John Bartholomew; Simon Williams=Ginger GM=GingerGM; Hanging Pawns=Stjepan Tomic; Remote Chess Academy=Igor Smirnov; Saint Louis Chess Club; Jonathan Schrantz; Yasser Seirawan; Chess Vibes=Nelson Lopez=Nelson; Anna Rudolf; Jerry=ChessNetwork; Tania Sachdev; Robert Hess; Danny Rensch=Daniel Rensch; Tallulah Roberts=lularobs; Andrew Tang=Penguingm; Fabiano Caruana=C-Squared; Molton=MoltonMvp; Ludwig=Ludwig Ahgren; xQc; Pia Cramling; Hans Niemann; Gukesh
+D PowerPlayChess=Daniel King; thechesswebsite=Kevin Butler; Kingscrusher=Tryfon Gavriel; Jozarov=Jozarov's Chess Channel; ChessDojo=Jesse Kraai=David Pruess=Kostya Kavutskiy; Mato Jelic=Mato; Oleksandr Bortnyk; Jennifer Shahade; Christof Sielecki=chessexplained; Peter Svidler; Boris Alterman; Julesgambit=Jules Gambit; NoelStuder=Noel Studer; Keti Tsatsalashvili; Witty Alien=Witty_Alien; Alex Banzea; Vidit Gujrathi=Vidit; Canty=James Canty; Chesspage1=Joel=Chess Page One
+G Andras Toth; Alessia Santeramo; Jan Gustafsson=Gusti; Niclas Huschenbeth=ChessLE; Svitlana Demchenko; MattyDPerrine
+
+@screen|Culture|Name a film, series or musical about chess|the
+P The Queen's Gambit
+C Searching for Bobby Fischer=Innocent Moves; Pawn Sacrifice
+S Queen of Katwe; Magnus; Chess
+R The Seventh Seal; Critical Thinking; Knights of the South Bronx; Bobby Fischer Against the World; Game Over: Kasparov and the Machine=Game Over; Life of a King; The Luzhin Defence; Untold: Chess Mates=Chess Mates; Computer Chess; Geri's Game; Rematch
+D Fresh; Dangerous Moves=La Diagonale du fou; The Dark Horse; Brooklyn Castle; Fahim=The Chess Player=Checkmate Fahim; Queen to Play=Joueuse; The Royal Game=Chess Story=Brainwashed=Schachnovelle; Knight Moves; The Coldest Game; The Tournament; Algorithms; Glory to the Queen; Queen of Chess; The Chess Players=Shatranj Ke Khilari; The Champion of Auschwitz; Closing Gambit
+G Chess Fever=Shakhmatnaya Goryachka; The Chess Game of the Wind=Chess of the Wind; Night Moves; The Great Chess Movie; Wazir; Black and White Like Day and Night=Schwarz und weiß wie Tage und Nächte; Long Live the Queen; Uncovered
+
+@variant|Variants|Name a chess variant|chess the variant
+P Chess960=Fischer Random=Freestyle Chess=960=Fischer Random Chess; Bughouse
+C Atomic Chess=Atomic; Four-Player Chess=4 Player Chess
+S Crazyhouse; King of the Hill; Three-Check=3 Check; Duck Chess; Antichess=Giveaway=Suicide Chess=Losers; Fog of War=Dark Chess; Horde; Shogi=Japanese Chess; Xiangqi=Chinese Chess; Giga Chess=Gigachess
+R 3D Chess=Three Dimensional Chess=Tri-dimensional chess; 5D Chess=5D Chess With Multiverse Time Travel; Racing Kings; Spell Chess; Janggi=Korean Chess; Makruk=Thai Chess; Seirawan Chess=S-Chess; Capablanca Chess; Kriegspiel; Blindfold Chess; Setup Chess; Hexagonal Chess=Hex Chess=Glinski; Hand and Brain; No Castling Chess=No Castle; Torpedo Chess=Torpedo; Chaturanga; Shatranj; Los Alamos Chess; Knightmare Chess; Infinite Chess; Really Bad Chess; Fairy Chess; Shuffle Chess; Minichess=Mini Chess; Gothic Chess; Chaturaji
+D Alice Chess; Cylinder Chess=Cylindrical Chess; Grand Chess; Omega Chess; Courier Chess; Circular Chess=Round Chess; Sittuyin=Burmese Chess; Knight Relay Chess=Knight Relay; Progressive Chess=Scotch Chess; Maharajah and the Sepoys=Maharajah; Dunsany's Chess; Marseillais Chess=Double Move Chess; Checkless Chess; Berolina Chess; Dragonchess; Tamerlane Chess=Timur Chess; Chu Shogi; Andernach Chess; Baroque Chess=Ultima; Janus Chess; Laser Chess=Khet; Star Trek Chess; Absorption Chess; Chessence; Benedict Chess; Extinction Chess; Displacement Chess; Knightmate; Monster Chess; Raumschach; Wildebeest Chess
+G Taikyoku Shogi; Grant Acedrex=Acedrex; Chess with Different Armies=Different Armies; Tenjiku Shogi; Hiashatar; Shatar; Jeson Mor; Ko Shogi; Patrol Chess; Rifle Chess; Chessplode; Senterej=Ethiopian Chess
+
+@study|Endgames|Name a famous endgame position, technique or rule|position endgame the rule technique maneuver method
+P Opposition=The Opposition; Lucena Position=Lucena
+C Philidor Position=Philidor; Zugzwang; Fifty Move Rule=50 move rule
+S Building a Bridge=Bridge; Rule of the Square=Square Rule=Square of the pawn; Passed Pawn=Passed Pawns; Triangulation; Stalemate; Bishop and Knight Mate=Bishop and Knight; Opposite-Colored Bishops=Opposite colour bishops; Wrong Bishop=Wrong Rook Pawn=Wrong Colored Bishop
+R Vancura Position=Vancura; Saavedra Position=Saavedra; Distant Opposition; Réti Endgame=Reti Manoeuvre=Réti Study; Tarrasch Rule=Rooks behind passed pawns; Trébuchet=Mutual Zugzwang; Fortress; King Activity=Active King; Outside Passed Pawn; Key Squares=Critical Squares; Shouldering=Shoulder Charge=Body Check; Two Knights Endgame=Two Knights; Pawn Breakthrough=Breakthrough; Underpromotion; W Manoeuvre; Cutting off the King=Cut Off; Principle of Two Weaknesses=Two Weaknesses; Short Side Defense; Back Rank Defense=Passive defense; Third Rank Defense; Tablebase; Perpetual Check
+D Troitzky Line; Corresponding Squares=Sister Squares; Cochrane Defense=Cochrane; Deletang Triangles=Deletang; Karstedt Fortress=Karstedt; Szen Position=Szen; Centurini Position=Centurini; Second Rank Defense; Lasker Maneuver=Lasker Trick; Diagonal Opposition; Virtual Opposition; Pawn Majority=Queenside Majority; Lateral Check=Side Checks=Checking Distance; Frontal Attack=Frontal Defense; Connected Passed Pawns; Bähr's Rule=Bahr
+G Kling and Horwitz Position=Kling and Horwitz; Prokeš Maneuver=Prokes Maneuver=Prokes; Lolli Position=Lolli; Allumwandlung
+
+@famous|Famous games|Name a chess game known by a nickname (or its players)|game the
+P The Immortal Game=Immortal=Anderssen vs Kieseritzky=Anderssen Kieseritzky; The Opera Game=Opera=Night at the Opera
+C Game of the Century=Byrne vs Fischer=Fischer Byrne=Byrne Fischer
+S The Evergreen Game=Evergreen=Anderssen Dufresne; Kasparov's Immortal=Kasparov vs Topalov=Kasparov Topalov
+R Kasparov vs the World=Kasparov versus the World; Deep Blue vs Kasparov Game 6=Deep Blue Kasparov=Kasparov Deep Blue; Polish Immortal=Glücksberg Najdorf; Rubinstein's Immortal=Rotlewi Rubinstein; Immortal Zugzwang Game=Immortal Zugzwang=Sämisch Nimzowitsch; The Gold Coins Game=American Beauty=Levitsky Marshall=Marshall's Queen Move; Fischer vs Spassky Game 6=Fischer Spassky Game 6=Fischer Spassky; The Pearl of Wijk aan Zee=Aronian Anand
+D Immortal Draw=Hamppe Meitner; Peruvian Immortal=Canal; Uruguayan Immortal; Torre vs Lasker=The Windmill=Torre Lasker; Pearl of Zandvoort=Euwe Alekhine; Short's King Walk=Short Timman; Lasker vs Thomas=Edward Lasker Thomas=Lasker Thomas; Wei Yi's Immortal=Wei Yi Bruzon; Shirov's Bishop=Topalov Shirov; Ivanchuk Yusupov; Marshall vs Capablanca=Capablanca Marshall; Immortal Losing Game=Immortal Losing
+G Napoleon vs The Turk; Steinitz vs von Bardeleben=Battle of Hastings=Steinitz Bardeleben; Scachs d'amor=Love Chess
+
+@tourney|Events|Name a chess tournament or championship event|chess tournament the
+P World Chess Championship=World Championship; Candidates Tournament=Candidates
+C Chess Olympiad=Olympiad; Tata Steel Chess=Wijk aan Zee=Tata Steel=Hoogovens=Corus
+S Titled Tuesday; Chess World Cup=World Cup=FIDE World Cup; Norway Chess; Sinquefield Cup; Speed Chess Championship; PogChamps; World Blitz Championship=World Blitz; World Rapid Championship=World Rapid=World Rapid and Blitz; Grand Swiss=FIDE Grand Swiss; US Chess Championship=US Championship; Grand Chess Tour; US Open
+R Champions Chess Tour; Freestyle Chess Grand Slam=Freestyle Grand Slam; Gibraltar Masters=Gibraltar; Linares; London Chess Classic=London Classic; Dortmund=Dortmund Sparkassen; Women's World Championship=Women's World Chess Championship; FIDE Grand Prix=Grand Prix; Collegiate Chess League; Reykjavik Open; Biel Chess Festival=Biel; European Team Championship; Bundesliga=Chess Bundesliga=Schachbundesliga; Global Chess League; World Junior Championship=World Junior; Esports World Cup; Magnus Carlsen Invitational; Tal Memorial; Isle of Man; Bullet Chess Championship; Chess Boxing World Championship=Chess Boxing; Qatar Masters; Superbet Classic=Superbet; Women's Candidates; World Open; Chessable Masters; Cairns Cup; Clutch Chess; Interzonal; Prague Chess Festival=Prague Masters; Pro Chess League; Asian Games; TCEC=Top Chess Engine Championship; Millionaire Chess; Nations Cup; Arena Kings; Freestyle Friday; Levitov Chess Week; European Championship=European Individual Championship; Grenke Chess Classic=Grenke; British Chess Championship=British Championship; UzChess Cup; Aeroflot Open=Aeroflot
+D Hastings=Hastings International; Zurich 1953; New York 1924; AVRO 1938=AVRO; Nottingham 1936=Nottingham; Shamkir Chess=Shamkir=Gashimov Memorial; Bilbao Masters=Bilbao; Capablanca Memorial; Rilton Cup; Amber=Melody Amber; Politiken Cup; Dubai Open; St Petersburg 1914; Hoogeveen; Mar del Plata; Poikovsky=Karpov Tournament; Cappelle la Grande; Piatigorsky Cup; Rubinstein Memorial; Soviet Championship=USSR Championship; Baden-Baden; Carlsbad=Karlsbad; Danzhou; Sharjah Masters=Sharjah; WR Masters; Las Vegas National Open=National Open; Chicago Open; Menorca Open; Djerba Masters
+G London 1851; San Remo 1930; Cambridge Springs 1904; Bled 1931; Moscow 1925; Buenos Aires 1939; Trophée Dole; Lone Pine; Vera Menchik Cup=Menchik Cup; Mannheim 1914; Paris 1867
+
+@site|Internet|Name a chess website, app or program|chess
+P Chess.com=Chesscom; Lichess
+C Chessable; ChessBase; ChessKid
+S Chess Tempo=ChessTempo; Internet Chess Club=ICC; Aimchess; Chess24; FIDE; Dr. Wolf=Dr Wolf=Learn Chess with Dr Wolf; Magnus Trainer=Play Magnus; Duolingo
+R 365Chess; Free Internet Chess Server=FICS; Playchess; ChessGames.com=Chessgames; DecodeChess; Chess Titans; Chessmaster; Lucas Chess; Scid=Scid vs PC=Scid vs Mac; Chessify; Battle Chess; Chess.org; Take Take Take; Listudy; Arena=Arena Chess GUI; Forward Chess; Really Bad Chess; Noctie; Chessly; En Croissant; Nibbler; Tabletop Simulator; Chess Ultra; FPS Chess; Shotgun King=Shotgun King The Final Checkmate; Chessvision=Chessvision.ai; ChessMood; ChessNetwork; 2700chess=2700 chess; Chessbook; The Week in Chess=TWIC; SocialChess; Red Hot Pawn; GameKnot; ChessCube; Wintrchess=Game Report; OpeningTree; Follow Chess; Pychess; iChess; Modern Chess; Chess Dojo
+D XBoard=WinBoard; Hiarcs Chess Explorer; Cute Chess; BanksiaGUI; ChessX; Tarrasch GUI; Chess Assistant; Kasparov Chess=Kasparovchess; Yahoo Chess; Chess Hotel; Chesspark; ChessOK; Aquarium; Schemingmind; ChessWorld; Queen Alice; ICCF; FlyOrDie; Lichess4545; Blitzin; Chess Position Trainer; PyChess Variants; DroidFish; PGN Mentor
+G Caissabase; Chessmetrics; Yet Another Chess Problem Database=YACPDB; Chess Variants Pages=Chessvariants.com; Instant Chess; Popeye; Pocket Fritz; ChessBomb
+
+@rank|Moves|Name a label a chess app can give your move|move
+P Brilliant; Blunder
+C Mistake; Best; Great=Great find=Great move
+S Inaccuracy; Excellent; Good
+R Book; Miss=Missed Win
+D Forced; Critical; Risky
+G Interesting; Dubious; Theory; Novelty
+
+@end|Rules|Name a way a chess game can end|by a the
+P Checkmate=Mate; Stalemate
+C Resignation=Resign=Resigning; Draw by Agreement=Agreement=Draw Offer=Draw
+S Timeout=Flagging=Flag Fall=Running out of time=Time; Threefold Repetition=Repetition=Three-fold; Insufficient Material=Not enough material
+R Fifty-Move Rule=50 move rule=Fifty move; Abandonment=Abandoned=Disconnecting=Leaving; Perpetual Check=Perpetual; Forfeit=No Show=Default
+D Dead Position; Timeout vs Insufficient Material=Time out vs insufficient material; Disqualification=Cheating=Arbiter Decision; Aborted=Abort; Illegal Moves=Illegal Move
+G Seventy-Five-Move Rule=75 move rule; Fivefold Repetition=Five-fold Repetition; Adjudication
+
+@term|Words|Name a chess word taken from another language|
+P Zugzwang; En Passant
+C Zwischenzug=Intermezzo; Fianchetto; Checkmate=Shah Mat
+S Gambit; J'adoube=Jadoube; Blitz; Patzer
+R Zeitnot; En Prise; Kibitzer=Kibitz=Kibitzing; Tempo=Tempi; Luft; Rook=Rukh; Giuoco Piano; Desperado; Kriegspiel; Tabiya=Tabia; Prophylaxis; Stalemate; Endspiel; Finesse; Epaulette
+D Kotov Syndrome; Zwischenschach; Giuoco Pianissimo; Sitzfleisch; Hauptturnier; Trébuchet; Remis; Turm; Dame; Fers=Ferz; Caissa; Roi; Tour; Cavalier; Springer; Läufer; Bauer; König; Allumwandlung; Alfil; Wesir=Wazir
+G Fingerfehler; Zugpflicht; Selbstmatt; Hilfsmatt
+
+@piece|Pieces|Name a chess piece, including ones from variants and history|the
+P Queen; King; Rook=Castle; Pawn
+C Knight=Horse; Bishop
+S Dragon; Archbishop=Princess=Cardinal=Janus; Chancellor=Empress=Marshall; Amazon; Cannon; Elephant=Alfil; Duck
+R Hawk; Unicorn; Camel; General=Gold General=Silver General; Lance; Wizard; Champion; Nightrider=Night Rider; Grasshopper; Ferz=Fers=Vizier; Wazir; Giraffe=Zurafa; Advisor=Guard=Mandarin; Chariot; Dragon King=Promoted Rook; Dragon Horse; Centaur; Gryphon=Griffin; Man=Commoner=Mann; Zebra; Counsellor; Superpawn; Jester=Fool; Soldier; Tokin
+D Dabbaba; Berolina Pawn=Berolina; Crowned Knight; Crowned Rook=Dragon King; Kirin; Phoenix; Lion; Leaper; Wildebeest; Rhino=Rhinoceros; Chameleon; Immobilizer; Coordinator; Withdrawer; Locust; Hopper; Mao; Leo; Pao; Vao; Squirrel; Antelope; Bow; Mammoth; Spy; Sepoy; Maharajah; Sage; Kangaroo; Crocodile=Cocodrillo; Kraken; Falcon; Go-Between; Drunk Elephant=Drunken Elephant; Free King; Siege Engine
+G Root-Fifty Leaper=Root 50 Leaper; Ubi-Ubi; Moose; Edgehog; Great General; Orphan; Aanca; Rose; Picket=Talia; Equihopper; Radial Leaper
+
+@book|Culture|Name a chess book|the chess
+P Bobby Fischer Teaches Chess; My 60 Memorable Games=60 Memorable Games; How to Win at Chess
+C My System; The Queen's Gambit
+S How to Reassess Your Chess; Chess for Dummies; Silman's Complete Endgame Course=Silman's Endgame Course; Logical Chess: Move by Move=Logical Chess; 1001 Chess Exercises for Beginners=1001 Chess Exercises; The Woodpecker Method=Woodpecker Method; Winning Chess Strategies; 100 Endgames You Must Know
+R Dvoretsky's Endgame Manual=Endgame Manual; Think Like a Grandmaster; Chess Fundamentals; The Art of Attack in Chess=Art of Attack; My Great Predecessors; The Amateur's Mind; Zurich 1953=Zurich International Chess Tournament 1953; The Life and Games of Mikhail Tal=Life and Games of Mikhail Tal; Modern Chess Openings=MCO; Winning Chess Tactics; Chess Story=The Royal Game; Endgame; The Luzhin Defense=The Defense; Through the Looking-Glass; Simple Chess; Understanding Chess Move by Move; Lasker's Manual of Chess; Common Sense in Chess; The Most Instructive Games of Chess Ever Played; Deep Thinking; How Life Imitates Chess; Game Changer; 5334 Problems, Combinations and Games=5334 Problems=Chess 5334; Pawn Power in Chess=Pawn Power; Grandmaster Preparation; Fundamental Chess Openings=FCO; Chess Strategy for Club Players; Pump Up Your Rating; The Inner Game of Chess; Chess Tactics for Champions; Positional Decision Making in Chess; Secrets of Modern Chess Strategy; Bobby Fischer Goes to War; The Immortal Game; All the Wrong Moves; Searching for Bobby Fischer; The Art of Learning; Win at Chess; Play Winning Chess; Forcing Chess Moves; Perfect Your Chess
+D The Game of Chess; Chess Praxis; Masters of the Chessboard; The Seven Deadly Chess Sins; Chess for Tigers; Rapid Chess Improvement; Chess Master at Any Age; Move First, Think Later; The Soviet Chess Primer=Soviet Chess Primer; Reinfeld's 1001 Winning Chess Sacrifices=1001 Winning Chess Sacrifices; The Sorcerer's Apprentice; Fire on Board; The Road to Chess Improvement; Chess Structures; Imagination in Chess; Recognizing Your Opponent's Resources; Endgame Strategy; Endgame Virtuoso; Analysing the Endgame; Secrets of Pawn Endings; Basic Chess Endings; Attack with Mikhail Tal; The Flanders Panel; The Eight; Chess Metaphors; The KGB Plays Chess; Birth of the Chess Queen; Alekhine's Best Games=My Best Games; Pandolfini's Endgame Course; Questions of Modern Chess Theory; The Kings of New York; The Chess Garden; Best Lessons of a Chess Coach; Chess Evolution
+G Göttingen Manuscript; The Morals of Chess; Repetición de Amores=Lucena's Book; Libro de los Juegos=Book of Games; Analyse du jeu des échecs=Philidor's Analysis; The Game and Playe of the Chesse; Handbuch des Schachspiels; Questo libro e da imparare; The Machine Plays Chess; The Oxford Companion to Chess=Oxford Companion
+
+@nick|Players|Name a chess player’s nickname or online handle|the
+P GothamChess=Gotham; Pragg
+S Nepo; Danya; MVL; Vishy; Fabi; Misha; The Magician from Riga=Magician of Riga=Magician; Ginger GM; Capa
+R The Mozart of Chess=Mozart; The Beast of Baku=Beast from Baku; Iron Tigran=Iron Petrosian; Chucky=Big Chucky; The Tiger from Madras=Tiger of Madras; The Boa Constrictor=Boa; Penguin=Penguingm; Shakh; Big Vlad; The Human Chess Machine=Chess Machine
+D The Pride and Sorrow of Chess=Pride and Sorrow; The Patriarch; Viktor the Terrible; DrNykterstein=Dr Nykterstein; DrDrunkenstein=Dr Drunkenstein; Minister of Defence; The Hand
+G The Black Death
+
+@loser|Players|Name someone who lost a world championship match
+P Ian Nepomniachtchi=Nepo=Nepomniachi; Fabiano Caruana=Fabi
+S Viswanathan Anand=Vishy; Boris Spassky; Sergey Karjakin; Ding Liren=Ding; Gukesh Dommaraju=D Gukesh; Garry Kasparov=Gary Kasparov
+R Anatoly Karpov; Boris Gelfand; Veselin Topalov; Vladimir Kramnik; Nigel Short; Viktor Korchnoi; Emanuel Lasker; José Raúl Capablanca=Capa; Alexander Alekhine; Mikhail Botvinnik; Mikhail Tal; Tigran Petrosian; Vasily Smyslov; Wilhelm Steinitz
+D Max Euwe; Efim Bogoljubov=Bogoljubow; Frank Marshall; Siegbert Tarrasch; Dawid Janowski=David Janowski; Mikhail Chigorin; Johannes Zukertort; Gata Kamsky; Michael Adams; Jan Timman; Alexei Shirov; Vassily Ivanchuk=Vasyl Ivanchuk
+G Isidor Gunsberg
+
+@country|History|Name a country where a world chess champion was born, or that one played for|the
+P Russia=Soviet Union=USSR; United States=USA=America=US
+S India; Norway; China; Cuba
+R Germany; Netherlands=Holland; Uzbekistan; Austria=Austria-Hungary; France; Bulgaria; Ukraine
+D Azerbaijan; Latvia; Georgia; Czech Republic=Czechia=Bohemia
+G Poland
+
+@title|Rules|Name a chess title|chess title
+P Grandmaster=GM; International Master=IM
+S FIDE Master=FM; Candidate Master=CM; World Champion; National Master=NM
+R Woman Grandmaster=WGM; Woman International Master=WIM; Woman FIDE Master=WFM; Super Grandmaster=Super GM; International Arbiter=IA; Master; Expert
+D Woman Candidate Master=WCM; FIDE Arbiter=FA; FIDE Trainer; FIDE Senior Trainer; Senior Master; Life Master=LM; Arena Grandmaster=AGM; Correspondence Grandmaster=ICCF Grandmaster; Arena Candidate Master=ACM; Honorary Grandmaster; International Organizer; FIDE Instructor; Arena FIDE Master=AFM; Arena International Master=AIM; National Arbiter=NA; Senior International Master=SIM; Correspondence Chess Master
+G Grandmaster for Chess Composition=Grandmaster of Chess Composition
+
+@trap|Openings|Name an opening trap|trap gambit the
+P Scholar's Mate; Fried Liver=Fried Liver Attack
+C Légal Trap=Legal's Mate=Legal's Trap
+S Fishing Pole Trap; Stafford Gambit Trap; Englund Gambit Trap; Fool's Mate; Blackburne Shilling Trap=Blackburne Shilling; Elephant Trap; Poisoned Pawn
+R Lasker Trap; Noah's Ark Trap; Siberian Trap; Budapest Gambit Trap=Kieninger Trap; Traxler Trap=Traxler; Rubinstein Trap; Halloween Gambit Trap; Tennison Gambit Trap=ICBM=Intercontinental Ballistic Missile; Vienna Gambit Trap; Marshall Trap
+D Cambridge Springs Trap; Mortimer Trap; Magnus Smith Trap; Tarrasch Trap; Monticelli Trap; Halosar Trap
+G Würzburger Trap
+
+@hall|History|Name a chess player born before 1900
+P Paul Morphy; José Raúl Capablanca=Capa
+C Aron Nimzowitsch
+S Emanuel Lasker; Alexander Alekhine; Wilhelm Steinitz; Philidor=François-André Danican Philidor
+R Adolf Anderssen; Howard Staunton; Akiba Rubinstein; Richard Réti; Savielly Tartakower; Siegbert Tarrasch; Frank Marshall; Harry Nelson Pillsbury; Mikhail Chigorin; Joseph Henry Blackburne; Johannes Zukertort; Ruy López de Segura=Ruy Lopez; Gioachino Greco; Lionel Kieseritzky; Henry Bird; Efim Bogoljubov; Ernst Grünfeld; Edward Lasker; Sam Loyd
+D Louis-Charles Mahé de La Bourdonnais=La Bourdonnais; Alexander McDonnell; Luis Ramírez de Lucena=Lucena; Pedro Damiano; Philipp Stamma=Stamma; Dawid Janowski; Carl Schlechter; Rudolf Spielmann; Milan Vidmar; Gyula Breyer; Géza Maróczy; Richard Teichmann; Amos Burn; Isidor Gunsberg; Louis Paulsen; James Mason; Szymon Winawer; Oldřich Duras; Jacques Mieses; Ossip Bernstein; Friedrich Sämisch; Fred Yates; Ernst Falkbeer; William Davies Evans=Captain Evans; John Cochrane; Samuel Boden; Jean Dufresne; Carl Jaenisch; Tassilo von der Lasa; Alexander Petrov; Bernhard Horwitz; Johann Löwenthal; Daniel Harrwitz; Sire de Légal=Legal; Giambattista Lolli; Domenico Ponziani; Alexey Troitsky=Troitzky; Paolo Boi; Giulio Polerio; Boris Kostić; George Walker; Max Lange; Curt von Bardeleben
+G Al-Adli=Al Adli ar-Rumi
+
+@person|Openings|Name an opening, defense or variation named after a person|opening defense defence variation attack gambit system game counterattack the
+P Ruy Lopez; Alekhine Defense
+C Najdorf Variation
+S Smith-Morra Gambit=Morra; Evans Gambit; Alapin Variation; Pirc Defense; Philidor Defense; Bird Opening; Petrov's Defense=Petroff; Marshall Attack; Nimzo-Indian Defense=Nimzowitsch Defense; Réti Opening; Grünfeld Defense; Winawer Variation; Benko Gambit
+R Sveshnikov Variation; Taimanov Variation; Tarrasch Variation=Tarrasch Defense; Rossolimo Attack; Trompowsky Attack; Larsen's Opening=Nimzo-Larsen Attack; Owen Defense; Ponziani Opening; Panov Attack; Rubinstein Variation; Steinitz Variation; Averbakh Variation; Petrosian Variation; Sämisch Variation; Richter-Rauzer Variation; Jobava London=Rapport-Jobava System; Colle System; Torre Attack; Bogo-Indian Defense; Milner-Barry Gambit; Traxler Counterattack; Blackmar-Diemer Gambit; Englund Gambit; Albin Countergambit; Falkbeer Countergambit; Maróczy Bind; Grob Opening; Keres Attack; Stafford Gambit; Kan Variation; McCutcheon Variation; Zukertort Opening; Kalashnikov Variation; Breyer Variation; Chigorin Defense; Karpov Variation; Botvinnik System; Smyslov Variation
+D Velimirovic Attack; Sozin Attack; Bronstein-Larsen Variation; Veresov Attack=Richter-Veresov Attack; Cochrane Gambit; Kieseritzky Gambit; Muzio Gambit; Tennison Gambit; Zaitsev System; Worrall Attack; Nakhmanson Gambit; Jerome Gambit; Göring Gambit; Van Geet Opening=Dunst Opening; Anderssen's Opening; Ragozin Defense; Simagin Variation; Makogonov Variation; Guimard Variation; Barnes Opening; Clemenz Opening; Saavedra; Kmoch Variation; Prins Variation; Gurgenidze System; Gedult Gambit; Tartakower Defense; Lasker Defense; Budapest; Hübner Variation; Cozio Defense; Damiano Defense
+G Mieses Opening
+
+@pawn|Strategy|Name a kind of pawn, pawn structure or pawn idea|pawn pawns structure the
+P Passed Pawn; Doubled Pawns; Isolated Pawn=Isolani=IQP=Isolated Queen Pawn
+C Pawn Chain
+S Backward Pawn; Pawn Storm; Connected Pawns=Connected Passed Pawns; Promotion; En Passant; Pawn Island=Pawn Islands; Hanging Pawns; Poisoned Pawn
+R Tripled Pawns; Pawn Majority=Queenside Majority; Minority Attack; Pawn Break=Break; Protected Passed Pawn; Outside Passed Pawn; Stonewall; Maróczy Bind; Hedgehog; Underpromotion; Pawn Center=Classical Center; Pawn Race; Carlsbad Structure=Carlsbad; Pawn Lever=Lever; Fianchetto; Dragon Structure; Blockade; Rook Pawn; Overextended Pawn; Pawn Shield=Pawn Cover; Pawn Sacrifice; Gambit Pawn; Fork
+D Phalanx=Pawn Phalanx; Candidate Passed Pawn=Candidate; Scheveningen Structure=Small Center; Pawn Duo=Duo; Boleslavsky Hole; Panov Structure; Benoni Structure; Weak Pawn; Quadrupled Pawns; Distant Passed Pawn; Mobile Center; Wing Pawn; Wrong Rook Pawn; Botvinnik System; French Structure; Hole; Outpost; Unopposed Pawn; Ram=Pawn Ram; Dynamic Center
+G Irish Pawn Center=Irish Center
+
+@slang|Words|Name some chess slang|chess
+P Blunder; Hang=Hanging=Hung; Flag=Flagging=Flagged
+C Botez Gambit
+S Patzer; Fish; Checkmate; Premove; Mouse Slip; En Passant=Holy Hell=Google En Passant; Brilliant; Blitz; Bullet; Gambit; Rook Lift; Take Take Take; Fork; The Rook=Rooook=The Roook
+R Woodpusher; Swindle; Time Trouble=Time Scramble; Hope Chess; Zeitnot; Kibitz=Kibitzer; Sandbagger=Sandbagging; Smurf=Smurfing; Dirty Flag; Skewer; Horsey=Horse; Pigs on the Seventh; Prep=Preparation; Theory; Bongcloud; Fried Liver; Berserk; Zugzwang; Tilt; Resign; Harry the h-pawn=Harry; Losing Trick; Juicer; Stockfish; Cheater; Grinding=Grind; Octopus Knight=Octopus; Desperado; J'adoube; Simul; Novelty; Tactics Tactics Tactics; Sac=Sack=Sacrifice; Exchange=The Exchange; Fianchetto; Bad Bishop; Tall Pawn=Big Pawn
+D Skittles; Coffeehouse Chess=Coffeehouse; Cheapo; Fingerfehler; Caveman Attack=Caveman; Duffer; Hack; Bust; Cook=Cooked; Luft; Fishing Pole; Alekhine's Gun; Grandmaster Draw; Hustler; Post Mortem; Wood Pusher; Touch Move; Bishop Pair; Trappy; Blitzed Out; Rabbit; Tabiya; Sitzfleisch; Caissa; Kotov Syndrome; Bye; Zwischenzug; Transpose; Romantic Chess
+G Spite Check
+
+@city|History|Name a city that has hosted a world championship match|city
+P New York=New York City; London
+S Moscow; Reykjavik; Dubai; Chennai; Singapore
+R Sochi; Astana; Berlin; Sofia; Bonn; Havana; Paris; Geneva; Saint Petersburg=Leningrad=St Petersburg; Vienna; Seville; Munich; Buenos Aires; Lyon
+D Elista; Baguio=Baguio City; Merano; New Orleans; St. Louis=Saint Louis; Philadelphia; Montreal; Düsseldorf; Nuremberg; Lausanne; Tehran; Tripoli; Groningen; The Hague; Baltimore; Memphis; Chicago; Washington=Washington DC; Amsterdam
+G Brissago
+
+@kit|Events|Name something you would find at a chess tournament|chess the
+P Chess Board=Board=Chessboard; Chess Clock=Clock=Timer; Pieces=Chess Pieces=Set=Chess Set; Players=Player
+C Scoresheet=Score Sheet=Notation Sheet
+S Pen=Pencil; Arbiter=Referee=Tournament Director=TD; Table=Tables; Chairs=Chair; Trophy=Trophies; Water=Water Bottle; Coffee; Spectators=Audience=Crowd; Grandmaster=Grandmasters; Prize Money=Prizes=Prize
+R Pairings=Pairing Sheet=Pairing List; Metal Detector; Name Card=Name Cards=Nameplate; Flag=Flags; Camera=Cameras; Commentators=Commentator; Analysis Room=Skittles Room; Medal=Medals; Extra Queen=Spare Queen; Kids=Children; Parents; Books=Book Stall=Book Stand; Snacks=Snack=Banana=Chocolate=Food; Rules; Silence; Computer=Laptop; Playing Hall=Hall; Sponsor=Sponsors; Bathroom=Toilet; Standings=Crosstable; Schedule; Bye; Journalists=Press=Media; Volunteers; Photographer=Photographers; Coach=Coaches; Headphones=Earplugs; Cheater=Cheaters
+D DGT Board=Electronic Board=E-Board; Tablecloth; Projector=Demonstration Board=Demo Board=Big Screen; Appeals Committee; Lanyard=Badge; Phone Locker=Phone Bag; Suit=Jacket; Rating Report; Security Guard=Security; Anti-Cheating Officer; Stage; Tie-Breaks=Tiebreak; Carpet; Signature; Handshake; Rope=Barrier; Lucky Charm; Thermos=Tea; Clipboard; Chess Bag=Bag; Doctor
+G Radio Frequency Scanner=RF Scanner=Signal Scanner

@@ -1,0 +1,43 @@
+Sicilian Defense: Najdorf Variation, English Attack
+Sicilian Defense: Dragon Variation, Yugoslav Attack
+Sicilian Defense: Scheveningen Variation, Keres Attack
+Sicilian Defense: Lasker-Pelikan Variation, Sveshnikov Variation
+Sicilian Defense: Taimanov Variation
+Sicilian Defense: Alapin Variation
+Sicilian Defense: Grand Prix Attack
+Sicilian Defense: Nyezhmetdinov-Rossolimo Attack
+Sicilian Defense: Smith-Morra Gambit
+French Defense: Winawer Variation
+French Defense: Advance Variation, Milner-Barry Gambit
+French Defense: McCutcheon Variation
+French Defense: Tarrasch Variation
+French Defense: Exchange Variation
+Ruy Lopez: Berlin Defense, Berlin Wall
+Ruy Lopez: Marshall Attack
+Ruy Lopez: Exchange Variation
+Ruy Lopez: Schliemann Defense
+Italian Game: Evans Gambit
+Italian Game: Two Knights Defense, Fried Liver Attack
+Italian Game: Two Knights Defense, Traxler Counterattack
+Italian Game: Giuoco Pianissimo
+Alekhine Defense: Four Pawns Attack
+King's Indian Defense: Four Pawns Attack
+King's Indian Defense: Sämisch Variation
+Nimzo-Indian Defense: Rubinstein System
+Nimzo-Indian Defense: Leningrad Variation
+Dutch Defense: Leningrad Variation
+Dutch Defense: Stonewall Variation
+Caro-Kann Defense: Panov Attack
+Caro-Kann Defense: Advance Variation
+Caro-Kann Defense: Classical Variation
+Semi-Slav Defense: Meran Variation
+Semi-Slav Defense: Botvinnik Variation
+Queen's Gambit Declined: Cambridge Springs Defense
+Queen's Gambit Declined: Albin Countergambit
+Petrov's Defense: Stafford Gambit
+Petrov's Defense: Classical Attack
+Pirc Defense: Austrian Attack
+Four Knights Game: Halloween Gambit
+King's Gambit Accepted: Kieseritzky Gambit
+King's Gambit Declined: Falkbeer Countergambit
+Indian Defense: Budapest Gambit

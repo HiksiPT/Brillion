@@ -1,0 +1,12 @@
+{
+  "name": "brillion",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  // The game itself. Only /api/ reaches the Worker, so loading the page costs no requests
+  "assets": { "directory": "../site", "run_worker_first": ["/api/*"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "brillion", "database_id": "local", "migrations_dir": "migrations" }],
+  "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room"] }],
+  // Request logs would record people's addresses, so they stay off
+  "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false } }
+}

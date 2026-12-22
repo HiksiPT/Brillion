@@ -1,0 +1,12 @@
+{
+  "name": "brillion-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "wrangler d1 migrations apply DB --local",
+    "dev": "wrangler dev --port 8790",
+    "test": "node test.js",
+    "deploy": "wrangler d1 migrations apply DB --remote && wrangler deploy"
+  },
+  "devDependencies": { "wrangler": "^4.176.2" }
+}
